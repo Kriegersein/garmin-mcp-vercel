@@ -30,6 +30,6 @@ Apps can read the same data as JSON with the same login: `GET /data/sleep?start=
 
 ## Development
 
-`npm install`, `npm run check`, `npm test`
+`bun install`, `bun run check`, `bun run test` (tests run on Node 24, like Vercel)
 
 Not affiliated with Garmin. Not medical advice. MIT license.
